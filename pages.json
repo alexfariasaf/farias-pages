@@ -57,6 +57,14 @@
       "brand": "afaa",
       "summary": "O que a avença mensal cobre, o que fica de fora, os três níveis de contratação e os prazos que entram no contrato.",
       "managed": false
+    },
+    {
+      "slug": "natal-2026-alta-paulista",
+      "title": "Natal 2026 — gastos das prefeituras da Alta Paulista",
+      "description": "Quanto as 31 prefeituras da Alta Paulista gastaram com o Natal de 2026 e o que já está em compra para o Réveillon. Dados públicos até 07/12/2026.",
+      "brand": "afaa",
+      "summary": "R$ 2,84 milhões em decoração, shows e cestas nas 31 cidades — e o Réveillon, que ainda não tem contrato fechado.",
+      "managed": false
     }
   ]
 }
